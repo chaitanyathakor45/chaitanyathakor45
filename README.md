@@ -55,6 +55,30 @@
 
 ---
 
+## 👀 Profile Preview  
+
+<p align="center">
+  <a href="https://github.com/chaitanyathakor45">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chaitanyathakor45&theme=default" width="95%"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/chaitanyathakor45">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=chaitanyathakor45&theme=default" height="150"/>
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=chaitanyathakor45&theme=default" height="150"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/chaitanyathakor45">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=chaitanyathakor45&theme=default" height="150"/>
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=chaitanyathakor45&theme=default&utcOffset=5.5" height="150"/>
+  </a>
+</p>
+
+---
+
 ## 🎓 Certifications  
 
 - ✅ Full-Stack Web Development with MERN – Apna College  
