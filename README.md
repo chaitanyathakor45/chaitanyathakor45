@@ -1,10 +1,10 @@
 <!-- Profile README -->
 
 # 👋 Hi, I'm **Chaitanya Thakor**  
-🚀 Full Stack Developer | MERN Stack | Blockchain Enthusiast  
+🚀 Junior Software Engineer | Angular & MEAN Stack | Product-Based SaaS
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3500&color=2C96C7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;MERN+Stack+Specialist;Blockchain+Explorer;Building+Scalable+%26+Secure+Apps" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3500&color=2C96C7&center=true&vCenter=true&width=600&lines=Junior+Software+Engineer;Angular+%26+MEAN+Stack+Developer;Building+Scalable+SaaS+Products;Clean+Code+%26+Secure+APIs" />
 </p>
 
 ---
@@ -12,33 +12,32 @@
 ## 🧑‍💻 About Me  
 
 - 🎓 Computer Science Engineer (B.E. – Pune University, CGPA: 8.2)  
-- 💻 Hands-on expertise in **MERN Stack, REST APIs, Angular**  
-- 🔒 Experienced in **secure authentication (JWT) & Blockchain apps**  
-- 📈 Strong grasp of **Agile, CI/CD basics, and API testing**  
-- 🌱 Currently exploring **Cloud & DevOps**  
+- 💻 Junior Software Engineer working on **ZENTIXS**, an enterprise SaaS platform (Adrta Technologies)  
+- 🌐 Focused on **Angular, MEAN stack, REST APIs, JWT security, and modular architecture**  
+- 📈 Experience in **Agile delivery, reusable components, performance optimization, and API testing**  
 
 ---
 
 ## 🛠️ Technical Skills  
 
-- **Languages:** Java, JavaScript, SQL, HTML5, CSS3  
-- **Frontend:** React.js (Hooks, Context API), Angular, Bootstrap, Angular Material  
-- **Backend:** Node.js, Express.js  
-- **Databases:** MongoDB, SQL  
-- **Tools & DevOps:** Git, GitHub, Postman, Docker, Kubernetes (basics), Jenkins (CI/CD basics)  
+- **Languages:** JavaScript, TypeScript, Java, SQL, HTML5, CSS3  
+- **Frontend:** Angular, Angular Material, Ng-Bootstrap, RxJS, Routing, Lazy Loading  
+- **Backend:** Node.js, Express.js, REST APIs, JWT Authentication  
+- **Databases:** MongoDB, SQL, Mongoose  
+- **Tools & Practices:** Git, GitHub, Postman, VS Code, Jira, Agile, OOP, SDLC, API Security, Responsive UI  
 
 ---
 
 ## 📂 Featured Projects  
 
-- 🔹 [Customer Management Form (Angular + Node.js)](https://github.com/chaitanyathakor45/Angular-Project-internship)  
-   ➝ Dynamic forms with validation → reduced errors by **60%**  
+- 🔹 [Customer Management Form – Geo Project (Angular + Node.js)](https://github.com/chaitanyathakor45/Angular-Project-internship)  
+  ➝ Responsive UI with reusable components and Reactive Forms, cutting user-input errors by **60%**  
 
-- 🔹 [E-commerce Platform (MERN + JWT)](https://github.com/chaitanyathakor45/Ecommers-MERN)  
-   ➝ Secure role-based access control → improved security by **40%**  
+- 🔹 [eCommerce Platform – MEAN + JWT](https://github.com/chaitanyathakor45/Ecommers-MERN)  
+  ➝ Secure JWT auth with role-based access, improving unauthorized access control by **40%**  
 
-- 🔹 [Food Supply Traceability (Blockchain + Java)](https://github.com/chaitanyathakor45/Food-Supply-Chain-Blockchain-based-project)  
-   ➝ Blockchain-powered supply chain → reduced fraud by **25%**  
+- 🔹 [Food Supply Traceability – Blockchain + Java](https://github.com/chaitanyathakor45/Food-Supply-Chain-Blockchain-based-project)  
+  ➝ Blockchain-backed traceability to enable transparent tracking across the supply chain  
 
 ---
 
@@ -81,8 +80,8 @@
 
 ## 🎓 Certifications  
 
-- ✅ Full-Stack Web Development with MERN – Apna College  
-- ✅ DSA in Java – Apna College  
+- ✅ Full-Stack Web Development with MEAN – Apna College  
+- ✅ Data Structures & Algorithms in Java – Apna College  
 - ✅ Front-End Development – Meta (Coursera)  
 
 ---
@@ -99,5 +98,5 @@
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=20&duration=3500&color=2C96C7&center=true&vCenter=true&width=600&lines=Code.+Build.+Secure.+Scale.;Passionate+Full+Stack+Developer;Always+Learning+%26+Adapting" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=20&duration=3500&color=2C96C7&center=true&vCenter=true&width=600&lines=Code.+Build.+Secure.+Scale.;Angular-first+Full+Stack+Developer;Always+Learning+%26+Improving" />
 </p>
